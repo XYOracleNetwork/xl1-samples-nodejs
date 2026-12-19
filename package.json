@@ -40,7 +40,7 @@
     "@opentelemetry/sdk-trace-base": "^2",
     "@scure/base": "~2.2.0",
     "@scure/bip39": "~2.2.0",
-    "@ariestools/sdk": "~5.0.102",
+    "@ariestools/sdk": "~8.3.0",
     "@xylabs/delay": "~5.0.102",
     "@xylabs/eslint-config-flat": "~7.12.3",
     "@xylabs/geo": "~5.0.102",
