@@ -1,6 +1,5 @@
-import { assertEx } from '@ariestools/sdk'
+import { assertEx, isDefined } from '@ariestools/sdk'
 import { delay } from '@xylabs/delay'
-import { isDefined } from '@ariestools/sdk'
 import type { XyoViewer } from '@xyo-network/xl1-sdk'
 
 export const waitForInitialBlocks = async (viewer: XyoViewer, maxAttempts = 10): Promise<void> => {

@@ -1,0 +1,14 @@
+allowBuilds:
+  '@mongodb-js/zstd': false
+  esbuild: true
+  kerberos: false
+  lmdb: true
+  mongodb-client-encryption: false
+  msgpackr-extract: true
+  protobufjs: true
+  unrs-resolver: true
+minimumReleaseAge: 1440
+minimumReleaseAgeExclude:
+  - '@ariestools/*'
+  - '@xyo-network/*'
+verifyDepsBeforeRun: false
